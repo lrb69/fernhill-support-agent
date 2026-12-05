@@ -5,7 +5,7 @@ An AI customer support agent for a small online shop. It answers from the shop's
 The shop, Fernhill Goods, is fictional (handmade ceramics, candles and linen). The help center is 19 short articles I wrote, including deliberate gaps, so the agent has things it must not answer.
 
 **Live demo:** https://fernhill-support-agent.vercel.app (chat at `/widget`; the inbox at `/dashboard` needs a passcode)
-**60-second walkthrough:** _add your video link here_
+
 
 ## What it does
 
