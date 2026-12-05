@@ -98,8 +98,10 @@ function pct(n: number, d: number) {
 }
 
 async function main() {
-  const cases: EvalCase[] = JSON.parse(readFileSync("evals/cases.json", "utf-8"));
-  console.log(`Running ${cases.length} cases (label: "${label}")`);
+  // Optional second argument: which test file to use (defaults to the main 50 cases)
+  const casesFile = process.argv[3] ?? "evals/cases.json";
+  const cases: EvalCase[] = JSON.parse(readFileSync(casesFile, "utf-8"));
+  console.log(`Running ${cases.length} cases from ${casesFile} (label: "${label}")`);
   console.log(`Settings: similarity cutoff ${MIN_SIMILARITY}, confidence cutoff ${CONFIDENCE_THRESHOLD}\n`);
 
   const results: CaseResult[] = [];

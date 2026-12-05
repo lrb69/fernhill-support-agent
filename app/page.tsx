@@ -149,8 +149,9 @@ export default function Home() {
             </p>
             <p>
               After two prompt changes it handed off all 14 and handled all 36 correctly. I tuned the prompt against
-              these same questions, so that result is a ceiling, not a guarantee. The write-up covers what the test does
-              and doesn&rsquo;t show.
+these same questions, so that result is a ceiling, not a guarantee. On 20 fresh questions it again never
+answered one that needed a person, but it sent one answerable question to a human anyway, which put the
+score at 19 of 20. The write-up covers what the tests do and don&rsquo;t show.
             </p>
             <p>
               <a

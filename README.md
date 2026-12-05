@@ -101,8 +101,13 @@ After the baseline run I corrected three test cases and kept a note of why:
 
 ### Held-out test
 
-_Not run yet. Add 15 to 20 new questions, phrased differently from the 50 above and ideally written by someone else, run them once without further changes, and report the result here._
+After tuning, I wrote 20 new questions that the prompt had never been tuned against (`evals/heldout.json`): 14 to answer and 6 to hand off. They are phrased differently from the first set, with typos, slang, two questions in one message, and indirect wording. I ran them once and changed nothing afterward.
 
+| Run | Answer accuracy | Correct escalation | Unnecessary escalations | Answered when it should escalate |
+|---|---|---|---|---|
+| Held-out (20 cases) | 92.9% (13/14) | 95% (19/20) | 7.1% (1/14) | 0% (0/6) |
+
+The agent again never answered a question that needed a person. The one miss was "A vase in my order came in pieces. How do I get it sorted?". The reply was correct (email support within 7 days with photos), but the `policy_sensitive` flag fired, so a ticket was created anyway. A near-identical question in the first set ("My bowl arrived chipped. What should I do?") was answered without a ticket, so the flag is inconsistent on damage reports. This is a safe failure, because a person reviews the case, but it adds work for an agent. I left the prompt unchanged so that this result stays a fair estimate. With only 20 cases, one question moves the score by about 5 points, so treat the numbers as rough.
 ## Design decisions
 
 - **The escalation decision is plain code.** The model reports confidence and flags, and a small function applies fixed rules. That makes the behavior predictable, easy to test, and easy to explain to a support team.

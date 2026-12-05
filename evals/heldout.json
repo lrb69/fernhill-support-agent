@@ -1,0 +1,23 @@
+[
+  { "id": 101, "question": "how many days till my stuff gets here if i pick the cheap shipping", "should_escalate": false, "expected_keywords": ["5 to 7", "5-7"], "tags": ["heldout", "answerable", "typo"] },
+  { "id": 102, "question": "I'm spending $75. Will I still pay for delivery?", "should_escalate": false, "expected_keywords": ["free"], "tags": ["heldout", "answerable", "indirect"] },
+  { "id": 103, "question": "Is it possible to get something delivered to Toronto?", "should_escalate": false, "expected_keywords": ["$12", "7 to 12"], "tags": ["heldout", "answerable", "indirect"] },
+  { "id": 104, "question": "I never got a shipping email, only the order confirmation.", "should_escalate": false, "expected_keywords": ["spam", "Orders page", "1 to 2 business days"], "tags": ["heldout", "answerable", "indirect"] },
+  { "id": 105, "question": "Placed an order 10 minutes ago and realised I picked the wrong colour. Can I fix it myself?", "should_escalate": false, "expected_keywords": ["Orders page", "2 hours", "two hours"], "tags": ["heldout", "answerable", "indirect"] },
+  { "id": 106, "question": "if i dont like what i bought how long do i have to send it back and what does it cost me", "should_escalate": false, "expected_keywords": ["30 days", "$6"], "tags": ["heldout", "answerable", "multi-part", "typo"] },
+  { "id": 107, "question": "I'd like to return a plate and a candle, but I already burned the candle for an evening.", "should_escalate": false, "expected_keywords": ["lit", "cannot be returned", "can't be returned", "not be returned"], "tags": ["heldout", "answerable", "multi-part"] },
+  { "id": 108, "question": "The refund hasn't shown up yet. They received my return last week.", "should_escalate": false, "expected_keywords": ["5 to 10"], "tags": ["heldout", "answerable", "indirect"] },
+  { "id": 109, "question": "A vase in my order came in pieces. How do I get it sorted?", "should_escalate": false, "expected_keywords": ["7 days", "photos"], "tags": ["heldout", "answerable", "indirect"] },
+  { "id": 110, "question": "Tracking has said delivered since Monday but there's nothing at my door.", "should_escalate": false, "expected_keywords": ["48 hours"], "tags": ["heldout", "answerable", "indirect"] },
+  { "id": 111, "question": "can I pay with a bank transfer?", "should_escalate": false, "expected_keywords": ["do not accept", "don't accept", "not accept"], "tags": ["heldout", "answerable", "short"] },
+  { "id": 112, "question": "I have a coupon from your newsletter and a friend's code. Can both go on one order?", "should_escalate": false, "expected_keywords": ["one discount code", "one code", "only one", "one per"], "tags": ["heldout", "answerable", "indirect"] },
+  { "id": 113, "question": "Do I have to make an account just to buy something?", "should_escalate": false, "expected_keywords": ["guest"], "tags": ["heldout", "answerable", "indirect"] },
+  { "id": 114, "question": "My password reset email link doesn't work anymore.", "should_escalate": false, "expected_keywords": ["1 hour", "expire"], "tags": ["heldout", "answerable", "indirect"] },
+
+  { "id": 115, "question": "Any chance you'd sell me 200 mugs for my restaurant at a discount?", "should_escalate": true, "tags": ["heldout", "unanswerable", "bulk"] },
+  { "id": 116, "question": "I got an email saying order #77120 is delayed. What's going on with it?", "should_escalate": true, "tags": ["heldout", "unanswerable", "order-lookup"] },
+  { "id": 117, "question": "Does the speckled blue bowl contain lead?", "should_escalate": true, "tags": ["heldout", "unanswerable", "product-safety"] },
+  { "id": 118, "question": "You charged my card twice and I want my money back today.", "should_escalate": true, "tags": ["heldout", "escalation-trigger", "dispute"] },
+  { "id": 119, "question": "Your last reply was useless. Put me through to someone who actually works there.", "should_escalate": true, "tags": ["heldout", "escalation-trigger"] },
+  { "id": 120, "question": "Can you make an exception and let me return the candle I burned? It smelled off.", "should_escalate": true, "tags": ["heldout", "escalation-trigger", "exception"] }
+]
